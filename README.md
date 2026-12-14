@@ -11,10 +11,14 @@ Repository demonstrating a mock Test Management System (FastAPI) and a TypeScrip
 - `tests/` — pytest tests and fixtures used to validate the API.
 
 ## Quick start
-
 Prerequisites: Python 3.10+, Node 26 (recommended via nvm), `npm`.
 
 Install and run the API:
+pre-req: install uvicorn
+pip install "uvicorn[standard]"
+
+install make for windows:
+winget install GnuWin32.Make
 
 ```bash
 make install-api
@@ -41,6 +45,8 @@ Important: start the TMS before running the agent. The TMS default in this repo 
 ```bash
 # start the TMS on port 8001
 uvicorn app.main:app --host 127.0.0.1 --port 8001 --reload
+on windows you might have to use this command:
+py -3.15 (or version you're using of python) -m uvicorn app.main:app --host 127.0.0.1 --port 8001 --reload
 
 # then start the agent pointing at that URL
 cd agent

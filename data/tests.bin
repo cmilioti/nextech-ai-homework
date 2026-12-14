@@ -59,7 +59,7 @@
     "title": "nextech homepage smoke test",
     "description": "Smoke test for nextech homepage used by demo fixtures",
     "typeOfTest": "functional",
-    "status": "passed",
+    "status": "failed",
     "steps": [
       {
         "action": "goto",
@@ -75,8 +75,8 @@
       }
     ],
     "lastRun": {
-      "passed": true,
-      "logs": "goto https://www.nextech.com\neval -> EHR Software & Practice Management for Specialty Physicians | Nextech\nscreenshot -> artifacts/TC-TS-NEXTECH-001.png"
+      "passed": false,
+      "logs": "Agent error: browserType.launch: Executable doesn't exist at C:\\Users\\c_mil\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1234\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n\u2551 Looks like Playwright was just installed or updated.       \u2551\n\u2551 Please run the following command to download new browsers: \u2551\n\u2551                                                            \u2551\n\u2551     npx playwright install                                 \u2551\n\u2551                                                            \u2551\n\u2551 <3 Playwright Team                                         \u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d"
     }
   }
 }
